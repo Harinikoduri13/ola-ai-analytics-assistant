@@ -108,3 +108,14 @@ ollama pull llama3.2:3b
 ```bash
 streamlit run app.py
 ```
+
+## Screenshots
+
+### Main Dashboard
+![Main Dashboard](screenshots/main_dashboard.png)
+
+### AI Question and Generated SQL
+![AI Query](screenshots/ai_query.png)
+
+### Database Result and AI Answer
+![AI Answer](screenshots/ai_answer.png)
