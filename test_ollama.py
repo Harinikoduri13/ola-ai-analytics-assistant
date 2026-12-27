@@ -1,11 +1,12 @@
+import os
 import ollama
 import mysql.connector
 
 # Connect to MySQL
 connection = mysql.connector.connect(
     host="localhost",
-    user="root",
-    password="K.minnu@4",
+    user="ola_reader",
+    password=os.getenv("MYSQL_PASSWORD"),
     database="Ola"
 )
 

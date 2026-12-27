@@ -39,7 +39,7 @@ def get_connection():
 
     return mysql.connector.connect(
         host="localhost",
-        user="root",
+        user="ola_reader",
         password=password,
         database="Ola"
     )
